@@ -1,0 +1,6 @@
+{
+  "name": "Vitality - Habit Tracker",
+  "description": "A gentle momentum habit tracking application with interactive daily routines, progress analytics, stats, achievements, and profile management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
